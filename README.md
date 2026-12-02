@@ -117,7 +117,6 @@ You'll find some more code examples in the `examples` directory, and plenty more
 3. `#include <toml++/toml.hpp>` (or `import tomlplusplus;`)
 
 ### Conan
-
 Add `tomlplusplus/3.5.1` to your conanfile.
 
 ### Tipi.build
